@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Accueil | Maison Azur</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-opening" data-page="accueil">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="Maison Azur, accueil">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">Maison Azur</span>
+      </a>
+
+      <details class="nav-accordion" open>
+        <summary class="nav-toggle">
+          <span>Gestion hôtelière</span>
+          <span class="nav-chevron" aria-hidden="true">⌄</span>
+        </summary>
+        <nav class="nav-list" aria-label="Formulaires">
+          <a class="nav-link" href="index.html" data-route="accueil" aria-current="page">
+            <span class="nav-icon" aria-hidden="true">⌂</span>
+            <span>Accueil</span>
+          </a>
+          <a class="nav-link" href="reservation.html" data-route="reservations">
+            <span class="nav-icon" aria-hidden="true">▤</span>
+            <span>Réservations</span>
+          </a>
+          <a class="nav-link" href="sejours.html" data-route="sejours">
+            <span class="nav-icon" aria-hidden="true">☼</span>
+            <span>Séjours</span>
+          </a>
+          <a class="nav-link" href="connexion.html" data-route="connexion">
+            <span class="nav-icon" aria-hidden="true">●</span>
+            <span>Compte</span>
+          </a>
+        </nav>
+      </details>
+
+      <p class="sidebar-note">Une gestion simple et attentive, au service de chaque séjour.</p>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <span class="breadcrumb">Accueil</span>
+        <span class="today" id="today"></span>
+      </header>
+
+      <section class="content" aria-labelledby="welcome-title">
+        <div class="intro-panel">
+          <p class="eyebrow">Votre espace hôtelier</p>
+          <h1 id="welcome-title">Bienvenue à la Maison Azur</h1>
+          <p class="intro">Retrouvez en un seul endroit les outils essentiels pour organiser les réservations et suivre les séjours de vos clients.</p>
+        </div>
+
+        <section class="welcome-card" aria-label="Présentation de l'application">
+          <p class="eyebrow">Maison Azur · Accueil</p>
+          <h2>Une belle expérience commence dès l’accueil.</h2>
+          <p>Choisissez une rubrique pour accéder au formulaire correspondant. Votre espace de gestion est prêt à vous accueillir.</p>
+        </section>
+
+        <div class="section-heading">
+          <h2>Que souhaitez-vous faire ?</h2>
+          <p>Accès rapide aux formulaires</p>
+        </div>
+
+        <div class="action-grid">
+          <a class="action-card" href="reservation.html">
+            <span class="action-icon" aria-hidden="true">▤</span>
+            <span class="action-copy">
+              <strong>Réservations</strong>
+              <span>Accéder à la gestion des réservations</span>
+            </span>
+            <span class="action-arrow" aria-hidden="true">›</span>
+          </a>
+          <a class="action-card" href="sejours.html">
+            <span class="action-icon" aria-hidden="true">☼</span>
+            <span class="action-copy">
+              <strong>Séjours</strong>
+              <span>Accéder au suivi des séjours clients</span>
+            </span>
+            <span class="action-arrow" aria-hidden="true">›</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

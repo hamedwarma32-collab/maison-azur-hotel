@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Séjours | Maison Azur</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-opening" data-page="sejours">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="Maison Azur, accueil">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">Maison Azur</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="true" aria-controls="hotel-nav">
+        <span>Gestion hôtelière</span>
+        <span class="nav-chevron" aria-hidden="true">⌄</span>
+      </button>
+      <nav class="nav-list" id="hotel-nav" aria-label="Formulaires">
+        <a class="nav-link" href="index.html" data-route="accueil">
+          <span class="nav-icon" aria-hidden="true">⌂</span>
+          <span>Accueil</span>
+        </a>
+        <a class="nav-link" href="reservation.html" data-route="reservations">
+          <span class="nav-icon" aria-hidden="true">▤</span>
+          <span>Réservations</span>
+        </a>
+        <a class="nav-link" href="sejours.html" data-route="sejours">
+          <span class="nav-icon" aria-hidden="true">☼</span>
+          <span>Séjours</span>
+        </a>
+        <a class="nav-link" href="connexion.html" data-route="connexion">
+          <span class="nav-icon" aria-hidden="true">●</span>
+          <span>Compte</span>
+        </a>
+      </nav>
+      <p class="sidebar-note">Une gestion simple et attentive, au service de chaque séjour.</p>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <span class="breadcrumb">Séjours</span>
+        <span class="today" id="today"></span>
+      </header>
+
+      <section class="content" aria-labelledby="page-title">
+        <header class="page-banner">
+          <p class="eyebrow">Gestion hôtelière</p>
+          <h1 id="page-title">Enregistrer un séjour</h1>
+          <p class="page-intro">Renseignez les informations nécessaires au suivi du séjour du client.</p>
+        </header>
+
+        <form class="form-card" data-local-form>
+          <p class="required-note"></p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="stay-guest-name">Nom du client </label>
+              <input id="stay-guest-name" name="guestName" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="reservation-reference">Référence de réservation </label>
+              <input id="reservation-reference" name="reservationReference" type="text" required>
+            </div>
+            <div class="field">
+              <label for="room-number">Numéro de chambre</label>
+              <input id="room-number" name="roomNumber" type="text">
+            </div>
+            <div class="field">
+              <label for="stay-status">Étape du séjour </label>
+              <select id="stay-status" name="stayStatus" required>
+                <option value="">Choisir une étape</option>
+                <option value="arrivee">Arrivée du client</option>
+                <option value="depart">Départ du client</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="stay-arrival-date">Date d’arrivée </label>
+              <input id="stay-arrival-date" name="arrivalDate" type="date" data-arrival-date required>
+            </div>
+            <div class="field">
+              <label for="stay-departure-date">Date de départ prévue </label>
+              <input id="stay-departure-date" name="departureDate" type="date" data-departure-date required>
+            </div>
+            <div class="field field-full">
+              <label for="stay-notes">Notes sur le séjour</label>
+              <textarea id="stay-notes" name="notes" rows="4"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="form-submit" type="submit">Vérifier le séjour</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
